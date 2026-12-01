@@ -1,0 +1,26 @@
+{
+  "name": "ui-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/simamz/ui-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/simamz/ui-automation/issues"
+  },
+  "homepage": "https://github.com/simamz/ui-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  }
+}
